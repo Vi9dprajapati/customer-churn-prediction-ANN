@@ -1,0 +1,2 @@
+- [x] Correct file names in app.py for model and scaler loading
+- [x] Run the Flask app to verify it starts without errors
